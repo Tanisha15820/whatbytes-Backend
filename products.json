@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "title": "Running Shoes",
+    "price": 99,
+    "category": "Clothing",
+    "image": "https://media.istockphoto.com/id/1350560575/photo/pair-of-blue-running-sneakers-on-white-background-isolated.jpg?s=612x612&w=0&k=20&c=A3w_a9q3Gz-tWkQL6K00xu7UHdN5LLZefzPDp-wNkSU=",
+    "rating": 4.5,
+    "brand": "Stride"
+  },
+  {
+    "id": 2,
+    "title": "Wireless Headphones",
+    "price": 129,
+    "category": "Electronics",
+    "image": "https://avstore.in/cdn/shop/files/1.AVStore-Sonos-Ace-Front-Angled-View-Hero-Black.jpg?v=1725620870",
+    "rating": 4.2,
+    "brand": "SoundX"
+  },
+  {
+    "id": 3,
+    "title": "Backpack",
+    "price": 79,
+    "category": "Clothing",
+    "image": "https://modernquests.com/cdn/shop/files/inateck-roll-top-laptop-backpack-black-1.jpg?v=1716108665",
+    "rating": 4.0,
+    "brand": "CarryPro"
+  },
+  {
+    "id": 4,
+    "title": "Smartwatch",
+    "price": 249,
+    "category": "Electronics",
+    "image": "https://images-cdn.ubuy.co.in/633b12488d2edc65997f4c20-smart-watch-bluetooth-smartwatch-touch.jpg",
+    "rating": 4.6,
+    "brand": "Tiko"
+  },
+  {
+    "id": 5,
+    "title": "Sunglasses",
+    "price": 149,
+    "category": "Clothing",
+    "image": "https://www.cleardekho.com/wp-content/uploads/2023/10/4487D-copy.jpg",
+    "rating": 4.1,
+    "brand": "ShadeCo"
+  },
+  {
+    "id": 6,
+    "title": "Digital Camera",
+    "price": 499,
+    "category": "Electronics",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTb4ccIm0zL9QXyvX6idkZG3kQLJFqG_VBxYw&s",
+    "rating": 4.4,
+    "brand": "FotoMax"
+  },
+  {
+    "id": 7,
+    "title": "T-shirt",
+    "price": 29,
+    "category": "Clothing",
+    "image": "https://thehouseofrare.com/cdn/shop/files/mano-mens-t-shirt-white27624_12378c0a-13fe-4ae7-898c-97937bbc2aae.jpg?v=1719483708",
+    "rating": 3.9,
+    "brand": "Cottonly"
+  },
+  {
+    "id": 8,
+    "title": "Smartphone",
+    "price": 699,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8c21hcnQlMjBwaG9uZXxlbnwwfHwwfHx8MA%3D%3D",
+    "rating": 4.7,
+    "brand": "BlueBerry"
+  },
+  {
+    "id": 9,
+    "title": "Coffee Maker",
+    "price": 89,
+    "category": "Home",
+    "image": "https://www.foodandwine.com/thmb/6HX5OWhB965Zb-yXVyoxptXnEFg=/fit-in/1500x1000/filters:no_upscale():max_bytes(150000):strip_icc()/FAW-Cuisinart_ConicalBurr_DGB2_4-0902-Russell-Kilgore.jpg-d12678773f4c426592fcf6aff01653b8.jpg",
+    "rating": 4.0,
+    "brand": "BrewIt"
+  },
+  {
+    "id": 10,
+    "title": "Blender",
+    "price": 59,
+    "category": "Home",
+    "image": "https://glenindia.com/cdn/shop/products/HandBlender_Black-SA4049LX_1024x1024.jpg?v=1744106961",
+    "rating": 3.8,
+    "brand": "MixPro"
+  },
+  {
+    "id": 11,
+    "title": "Desk Lamp",
+    "price": 39,
+    "category": "Home",
+    "image": "https://www.sunshineboulevard.in/cdn/shop/files/IMG_6866copy_1000x1000.jpg?v=1725337366",
+    "rating": 4.2,
+    "brand": "GlowLite"
+  },
+  {
+    "id": 12,
+    "title": "Jeans",
+    "price": 69,
+    "category": "Clothing",
+    "image": "https://t3.ftcdn.net/jpg/04/83/25/50/360_F_483255019_m1r1ujM8EOkr8PamCHF85tQ0rHG3Fiqz.jpg",
+    "rating": 4.1,
+    "brand": "DenimLab"
+  }
+]
